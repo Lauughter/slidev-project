@@ -3,7 +3,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "slidev build",
+    "build": "slidev build redbook-mcp-guide.md",
     "dev": "slidev --open redbook-mcp-guide.md",
     "export": "slidev export redbook-mcp-guide.md"
   },
